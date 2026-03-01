@@ -1,0 +1,47 @@
+{
+    "drive.google.com": {
+        "saas_name": "Google Drive",
+        "category": "Cloud Storage",
+        "approved": true,
+        "vendor_risk": 2,
+        "supports_pii": true,
+        "allowed_departments": ["HR", "Finance", "Engineering"],
+        "common_actions": ["login", "file_upload", "file_download", "share"]
+    },
+    "github.com": {
+        "saas_name": "Github",
+        "category": "Developer Tools",
+        "approved": true,
+        "vendor_risk": 2,
+        "supports_pii": false,
+        "allowed_departments": ["Engineering"],
+        "common_actions": ["login", "repo_clone","repo_push", "oauth_consent"]
+    },
+    "notion.so": {
+        "saas_name": "Notion",
+        "category": "Collaboration",
+        "approved": false,
+        "vendor_risk": 3,
+        "supports_pii": true,
+        "allowed_departments": ["HR" , "Sales"],
+        "common_actions": ["login", "file_upload", "share"]
+    },
+    "dropbox.com": {
+        "saas_name": "Dropbox",
+        "category": "Cloud Storage",
+        "approved": false,
+        "vendor_risk": 4,
+        "supports_pii": true,
+        "allowed_departments": ["Sales"],
+        "common_actions": ["login", "file_upload", "file_download", "share"]
+    },
+    "canva.com": {
+        "saas_name": "Canva",
+        "category": "Design",
+        "approved": false,
+        "vendor_risk": 3,
+        "supports_pii": false,
+        "allowed_departments": [ "Marketing"],
+        "common_actions": ["login", "file_upload", "download"]
+    }
+} 
